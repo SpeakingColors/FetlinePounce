@@ -130,7 +130,14 @@ pages = f"""<!doctype html><html><head><meta charset=utf-8><title>FetlinePounce 
 <h2 class=pb>Under the hood</h2>{meas}
 <h2>Recommendations</h2>{section("Recommendations")}
 <h2>Install, remove, files</h2>{section("Install")}
-<h2>Privacy and licence</h2><p>FetlinePounce collects nothing and never uses the network. The only link, in About and Support, opens your browser when you click it. Licence: AGPL-3.0-or-later, see LICENSE. Built with JUCE.</p>
+<h2>About and updates</h2>
+<p>The About and Support window has two buttons for updates and the source code.</p>
+<ul>
+<li><b>Open Studio 87 Gear Updater:</b> opens Studio 87 Gear Updater to check this plugin for updates. Nothing is sent anywhere. If it is not installed, the GitHub page opens instead and a one-line note tells you so.</li>
+<li><b>Open on GitHub:</b> opens this plugin's home page on GitHub in your browser. Nothing is sent by the plugin.</li>
+</ul>
+<p>Get Studio 87 Gear Updater from <a href="https://github.com/SpeakingColors/gearupdater/releases">github.com/SpeakingColors/gearupdater/releases</a>.</p>
+<h2>Privacy and licence</h2><p>FetlinePounce collects nothing and never uses the network. The links in About and Support open only when you click them. Licence: AGPL-3.0-or-later, see LICENSE. Built with JUCE.</p>
 </body></html>"""
 open(os.path.join(ROOT, "docs/manual.html"), "w", encoding="utf-8").write(pages)
 print("ok", len(ctrl), "controls", len(disp), "displays")
