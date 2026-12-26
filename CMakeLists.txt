@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow rewrites the VERSION below from the tag, so menu, installer and release agree.
-project(FetlinePounce VERSION 0.1.0)
+project(FetlinePounce VERSION 0.1.1)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)

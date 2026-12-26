@@ -8,7 +8,7 @@ A free, open source, cat-themed FET style limiting amplifier (VST3) by Studio 87
 <p align="center"><sub>The real plugin window, rendered offscreen from the compiled editor.</sub></p>
 
 ## Status
-Test build (v0.1.0, pre-release). The DSP core passes its own tests (levels, ratios, latency, aliasing, stability, bypass). The installers and the plugin have not been tried on real machines or in real DAWs yet; only CI (build and pluginval) has run them.
+Test build (v0.1.1, pre-release). The DSP core passes its own tests (levels, ratios, latency, aliasing, stability, bypass). The installers and the plugin have not been tried on real machines or in real DAWs yet; only CI (build and pluginval) has run them.
 
 ## Features
 - Ratios 4, 8, 12, 20 and the all-buttons mode; Input, Output, Attack, Release, Mix; Listen HP (detector only).

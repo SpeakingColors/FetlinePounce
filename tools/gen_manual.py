@@ -8,7 +8,7 @@ import json, os, sys, html, base64, io
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VER = sys.argv[1] if len(sys.argv) > 1 else "0.1.0"
+VER = sys.argv[1] if len(sys.argv) > 1 else "0.1.1"
 L = json.load(open(os.path.join(ROOT, "docs/mockup/layout.json")))
 RIG = 84  # the mockup's preview rig is not part of the plugin window
 
