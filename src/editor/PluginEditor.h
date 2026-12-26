@@ -17,7 +17,7 @@ public:
     void resetSize();
     void openDialogForTesting (const juce::String& name); // used by tools/snapshot.cpp
 
-    static constexpr int kW = 1200, kH = 556;
+    static constexpr int kW = 1200, kH = 530;
 
 private:
     FetlinePounceProcessor& proc;

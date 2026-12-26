@@ -4,7 +4,7 @@ namespace layout {
 struct Rc { float x, y, w, h; };
 struct Cell { const char* name; const char* label; const char* tip; Rc labelR, knob, end0R, end1R, val; const char* end0; const char* end1; };
 struct Key { const char* text; Rc r; const char* tip; const char* name; };
-constexpr int W = 1200, H = 556;
+constexpr int W = 1200, H = 530;      // the footer strip of the first mockups (26 px) is left out
 constexpr Rc cheekL = { 0.0f, 0.0f, 52.0f, 556.0f };
 constexpr Rc cheekR = { 1148.0f, 0.0f, 52.0f, 556.0f };
 constexpr Rc hdr = { 52.0f, 0.0f, 1096.0f, 46.0f };

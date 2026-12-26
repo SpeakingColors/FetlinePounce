@@ -34,7 +34,7 @@ Your saved presets (kept on remove unless you choose to delete them)
   Linux   : ~/.local/share/Studio 87/FetlinePounce/presets  (a Flatpak DAW keeps its own copy under ~/.var/app/<DAW id>/data/)
   To delete them yourself, remove the Studio 87/FetlinePounce folder at that place.
 
-Test build: these installers are built by GitHub Actions and have not been tried on real machines yet.
+These installers are built by GitHub Actions and have not been tried on real machines yet.
 
 Manual: FetlinePounce-manual.pdf (every control, the interface tour and the numbers behind the sound).
 Checksums: SHA256SUMS.

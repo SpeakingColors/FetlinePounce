@@ -325,11 +325,9 @@ private:
         text (g, gm ? String (live.grNow, 1) + " dB" : String (val >= 0 ? "+" : "") + String (val, 1), W / 2, 382, true, f (theme::FontKind::mono, 40.0f), Colour (0xff4a3f36));
         // little cat head and paw
         {
-            Path cat;
-            cat.startNewSubPath (8, 6); cat.lineTo (24, 22); cat.lineTo (40, 22); cat.lineTo (56, 6); cat.lineTo (60, 36);
-            cat.quadraticTo (60, 58, 32, 60); cat.quadraticTo (4, 58, 4, 36); cat.closeSubPath();
+            Path cat = Drawable::parseSVGPath ("M-210 0 L-81 74 Q0 40 81 74 L210 0 L208 185 C200 300 105 365 0 395 C-105 365 -200 300 -208 185 Z M153 164 C105 153 50 193 33 243 C88 255 144 223 153 164 Z M-153 164 C-105 153 -50 193 -33 243 C-88 255 -144 223 -153 164 Z"); cat.setUsingNonZeroWinding (false);   // the suite's cat head, the eyes left open
             g.setColour (Colour (0xffe0568f));
-            g.fillPath (cat, AffineTransform::scale (1.1f).translated (618, 350));
+            g.fillPath (cat, AffineTransform::scale (0.152f).translated (653, 353));
         }
         g.setColour (Colour (0xff4a3f36));
         g.fillEllipse (112 - 17, 392 - 14, 34, 28);

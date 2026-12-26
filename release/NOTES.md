@@ -1,11 +1,9 @@
-FetlinePounce test build: a free, open source FET style limiting amplifier (VST3) by Studio 87.
+Free and open source FET style limiting amplifier, by Studio 87 (VST3 and standalone app).
 
-**New in 0.1.1:** on Linux there is now one file to double click, `linux/FetlinePounce-Setup`. It installs the plugin, the app and the manual, also for DAWs from Flathub, without a password. No sound changes.
+**New in v0.1.2**
+- Walnut wood and the newer Studio 87 cat head, no footer strip
+- Linux: one file to double click, `linux/FetlinePounce-Setup`, also for DAWs installed as a Flatpak
 
-This is a pre-release. The DSP core is tested; the installers and the plugin are NOT yet tried on real machines or in real DAWs.
+No sound changes; your presets and projects load as before.
 
-Inside the zip: Windows installer, macOS package, Linux Flatpak extension and plain VST3 tarball, PDF manual, INSTALL.txt, LICENSE, SHA256SUMS.
-
-The installers are not code signed. Windows may show an "unknown publisher" screen: More info, then Run anyway. macOS may block the package: System Settings, Privacy and Security, Open Anyway. Signing needs paid certificates, which this free project does not have.
-
-Collects nothing; no network access.
+One zip, everything works offline: Windows installer, macOS installer, Linux installer, the PDF manual and INSTALL.txt. The installers are not signed, so Windows and macOS warn once; INSTALL.txt shows the clicks.

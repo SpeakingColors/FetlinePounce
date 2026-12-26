@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow rewrites the VERSION below from the tag, so menu, installer and release agree.
-project(FetlinePounce VERSION 0.1.1)
+project(FetlinePounce VERSION 0.1.2)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -26,6 +26,7 @@ juce_add_binary_data(FetlineAssets SOURCES
 set_target_properties(FetlineAssets PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
 juce_add_plugin(FetlinePounce
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/fetlinepounce-512.png" ICON_SMALL "${CMAKE_CURRENT_SOURCE_DIR}/packaging/icon/fetlinepounce-256.png"
     COMPANY_NAME "Studio 87"
     PLUGIN_MANUFACTURER_CODE Stu8
     PLUGIN_CODE Fetl
@@ -35,8 +36,8 @@ juce_add_plugin(FetlinePounce
     NEEDS_MIDI_OUTPUT FALSE
     VST3_CATEGORIES Fx Dynamics
     COPY_PLUGIN_AFTER_BUILD FALSE
-    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/assets/icon/icon-512.png"
-    ICON_SMALL "${CMAKE_CURRENT_SOURCE_DIR}/assets/icon/icon-64.png"
+
+
     PRODUCT_NAME "FetlinePounce")
 
 set(FP_SOURCES
